@@ -912,6 +912,7 @@ display:
                   collapsible_disable_automatic_open: false
                   open_by_default: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                   field_classes: ''
               field_neighborhood_target_id:
@@ -928,6 +929,7 @@ display:
                   collapsible_disable_automatic_open: false
                   open_by_default: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                   field_classes: ''
               field_activity_type_target_id:
@@ -944,6 +946,7 @@ display:
                   collapsible_disable_automatic_open: false
                   open_by_default: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                   field_classes: ''
               field_mentors_end_status_target_id:
@@ -960,6 +963,7 @@ display:
                   collapsible_disable_automatic_open: false
                   open_by_default: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                   field_classes: ''
               field_coordinators_end_status_target_id:
@@ -976,6 +980,7 @@ display:
                   collapsible_disable_automatic_open: false
                   open_by_default: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                   field_classes: ''
               field_date_start_value:
@@ -992,6 +997,7 @@ display:
                   collapsible_disable_automatic_open: false
                   open_by_default: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                   field_classes: ''
               field_date_start_value_1:
@@ -1008,6 +1014,7 @@ display:
                   collapsible_disable_automatic_open: false
                   open_by_default: false
                   is_secondary: false
+                  no_reset: false
                   hide_label: false
                   field_classes: ''
       access:
@@ -1121,9 +1128,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -1163,9 +1167,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -1211,9 +1212,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -1259,9 +1257,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -1307,9 +1302,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -1355,9 +1347,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
           is_grouped: false
           group_info:
             label: ''
@@ -1400,12 +1389,11 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -1448,12 +1436,11 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -1498,6 +1485,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -1542,6 +1531,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -1676,6 +1667,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
       query:
@@ -2274,7 +2266,7 @@ display:
           set_precision: false
           precision: 0
           decimal: .
-          format_plural: 0
+          format_plural: false
           format_plural_string: !!binary MQNAY291bnQ=
           prefix: ''
           suffix: ''
@@ -2986,9 +2978,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -3028,9 +3017,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -3076,9 +3062,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -3124,9 +3107,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -3172,9 +3152,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -3224,12 +3201,11 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -3272,12 +3248,11 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''

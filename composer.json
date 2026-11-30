@@ -56,7 +56,7 @@
         "drupal/content_fixtures": "^3.2",
         "drupal/core-dev": "^11.3",
         "ergebnis/composer-normalize": "^2.44",
-        "itk-dev/drupal_translation_extractor": "^1.0"
+        "itk-dev/drupal_translation_extractor": "^2.0"
     },
     "conflict": {
         "drupal/drupal": "*"
@@ -98,8 +98,8 @@
             "ergebnis/composer-normalize": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
-            "tbachert/spi": true,
-            "symfony/runtime": true
+            "symfony/runtime": true,
+            "tbachert/spi": true
         },
         "sort-packages": true
     },

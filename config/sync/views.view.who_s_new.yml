@@ -4,6 +4,7 @@ status: false
 dependencies:
   module:
     - user
+    - views_string_aggregation
 _core:
   default_config_hash: o_8fSWHZOVIbydZACGsSX09DtuJhqkRmNOzcVj-4bQI
 id: who_s_new

@@ -4,6 +4,11 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.club.field_address
+    - field.field.node.club.field_available_activities
+    - field.field.node.club.field_email
+    - field.field.node.club.field_homepage
+    - field.field.node.club.field_phone
     - node.type.club
   module:
     - user

@@ -3,8 +3,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
-"POT-Creation-Date: 2026-05-15 10:52+0200\n"
-"PO-Revision-Date: 2026-05-15 10:52+0200\n"
+"POT-Creation-Date: 2026-11-30 14:11+0100\n"
+"PO-Revision-Date: 2026-11-30 14:11+0100\n"
 "Last-Translator: NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
@@ -250,6 +250,9 @@ msgstr "Samtykke til kontakt"
 msgid "Copy failed."
 msgstr "Kopiering fejlede."
 
+msgid "Create from signup"
+msgstr "Opret fra tilmelding"
+
 msgid "Data consent"
 msgstr "Samtykke til data"
 
@@ -426,6 +429,9 @@ msgstr "Vis kun til koordinatorer"
 
 msgid "Sign up"
 msgstr "Tilmeld"
+
+msgid "Sign up form"
+msgstr "Tilmeldingsformularer"
 
 msgid "Start date"
 msgstr "Startdato"

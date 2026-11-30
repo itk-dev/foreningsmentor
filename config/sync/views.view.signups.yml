@@ -16,6 +16,7 @@ dependencies:
     - node
     - taxonomy
     - user
+    - views_string_aggregation
 id: signups
 label: Tilmeldinger
 module: views
@@ -604,9 +605,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -652,9 +650,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
           is_grouped: true
           group_info:
             label: Tilstand
@@ -698,6 +693,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: 'entity:node'
         options:

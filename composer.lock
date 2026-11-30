@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "54026bf04766c6b421aeed2989882f95",
+    "content-hash": "e59090642c1b1dc884682e05af598295",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -7722,12 +7722,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/http-kernel.git",
-                "reference": "d9586c7864973d468328e2e96fdb76b4b2f22437"
+                "reference": "5bb24524c79d39519b8feeba7210ff610f2fc7a2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/http-kernel/zipball/d9586c7864973d468328e2e96fdb76b4b2f22437",
-                "reference": "d9586c7864973d468328e2e96fdb76b4b2f22437",
+                "url": "https://api.github.com/repos/symfony/http-kernel/zipball/5bb24524c79d39519b8feeba7210ff610f2fc7a2",
+                "reference": "5bb24524c79d39519b8feeba7210ff610f2fc7a2",
                 "shasum": ""
             },
             "require": {
@@ -7833,8 +7833,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-28T21:11:46+00:00",
-            "published-time": "2026-11-29T15:40:24+00:00"
+            "time": "2026-11-30T10:49:42+00:00",
+            "published-time": "2026-11-30T13:05:16+00:00"
         },
         {
             "name": "symfony/mailer",
@@ -12272,31 +12272,31 @@
         },
         {
             "name": "itk-dev/drupal_translation_extractor",
-            "version": "1.4.0",
+            "version": "2.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/itk-dev/drupal_translation_extractor.git",
-                "reference": "fdb8dc27992482779efe6eb348c11a177427f7d2"
+                "reference": "125cf6f9f3307978ac8c7e09b17268a55a8fd1bd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/itk-dev/drupal_translation_extractor/zipball/fdb8dc27992482779efe6eb348c11a177427f7d2",
-                "reference": "fdb8dc27992482779efe6eb348c11a177427f7d2",
+                "url": "https://api.github.com/repos/itk-dev/drupal_translation_extractor/zipball/125cf6f9f3307978ac8c7e09b17268a55a8fd1bd",
+                "reference": "125cf6f9f3307978ac8c7e09b17268a55a8fd1bd",
                 "shasum": ""
             },
             "require": {
-                "drupal/core": "^10 || ^11",
-                "php": "^8.3",
-                "symfony/translation": "^6 || ^7 || ^8",
-                "symfony/twig-bridge": "^6 || ^7 || ^8"
+                "drupal/core": "^11.4",
+                "drush/drush": "^13.8",
+                "php": "^8.4",
+                "symfony/translation": "^7 || ^8",
+                "symfony/twig-bridge": "^7 || ^8"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.48",
-                "friendsofphp/php-cs-fixer": "^3.91",
-                "phpstan/phpstan": "^2.1",
-                "phpunit/phpunit": "^12.5",
-                "rector/rector": "^2.3",
-                "vincentlanglet/twig-cs-fixer": "^3.11"
+                "drupal/core-dev": "^11.4",
+                "ergebnis/composer-normalize": "^2.54",
+                "friendsofphp/php-cs-fixer": "^3.95",
+                "rector/rector": "^2.8",
+                "vincentlanglet/twig-cs-fixer": "^4.1"
             },
             "type": "drupal-module",
             "notification-url": "https://packagist.org/downloads/",
@@ -12306,10 +12306,10 @@
             "description": "drupal_translation_extractor",
             "support": {
                 "issues": "https://github.com/itk-dev/drupal_translation_extractor/issues",
-                "source": "https://github.com/itk-dev/drupal_translation_extractor/tree/1.4.0"
+                "source": "https://github.com/itk-dev/drupal_translation_extractor/tree/2.0.0"
             },
-            "time": "2026-09-28T13:51:15+00:00",
-            "published-time": "2026-09-28T13:51:43+00:00"
+            "time": "2026-10-30T13:00:49+00:00",
+            "published-time": "2026-10-30T13:01:12+00:00"
         },
         {
             "name": "lullabot/mink-selenium2-driver",

@@ -8,7 +8,7 @@ dependencies:
     - field.field.node.journal_entry.field_only_for_coordinators
     - node.type.journal_entry
   module:
-    - text
+    - text_with_summary
 id: node.journal_entry.default
 targetEntityType: node
 bundle: journal_entry
