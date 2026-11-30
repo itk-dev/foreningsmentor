@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.8.9] 2026-11-30
+
+* [PR-59](https://github.com/itk-dev/foreningsmentor/pull/58)
+  * Quaterly maintanence
+
 * [PR-58](https://github.com/itk-dev/foreningsmentor/pull/58)
   * Drupal contrib module update
 
