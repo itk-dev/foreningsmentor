@@ -13,13 +13,12 @@
         "php": "^8.3.0",
         "composer/installers": "^2.0",
         "cweagans/composer-patches": "^1.7",
-        "drupal/adminimal_theme": "^1.7",
         "drupal/better_exposed_filters": "^7.1",
         "drupal/bricks": "^2.1",
         "drupal/cer": "^5.0@beta",
-        "drupal/core-composer-scaffold": "^10.4",
-        "drupal/core-project-message": "^10.4",
-        "drupal/core-recommended": "^10.4",
+        "drupal/core-composer-scaffold": "^11.3",
+        "drupal/core-project-message": "^11.3",
+        "drupal/core-recommended": "^11.3",
         "drupal/csv_serialization": "^4.0",
         "drupal/eck": "^2.1",
         "drupal/entity": "^1.2",
@@ -35,7 +34,7 @@
         "drupal/login_redirect_per_role": "^1.8",
         "drupal/memcache": "^2.5",
         "drupal/menu_item_role_access": "^2.0",
-        "drupal/metatag": "^1.16",
+        "drupal/metatag": "^2.2",
         "drupal/node_view_permissions": "^2.0",
         "drupal/paragraphs": "^1.12",
         "drupal/pathauto": "^1.8",
@@ -46,7 +45,7 @@
         "drupal/views_bulk_operations": "^4.2",
         "drupal/views_data_export": "^1.0",
         "drupal/views_string_aggregation": "^1.0",
-        "drush/drush": "^13",
+        "drush/drush": "^13.8",
         "furf/jquery-ui-touch-punch": "dev-master",
         "itk-dev/itk_siteimprove": "^1.4",
         "itk-dev/web_accessibility_statement": "^1.0",
@@ -55,7 +54,7 @@
     },
     "require-dev": {
         "drupal/content_fixtures": "^3.2",
-        "drupal/core-dev": "^10.1",
+        "drupal/core-dev": "^11.3",
         "ergebnis/composer-normalize": "^2.44",
         "itk-dev/drupal_translation_extractor": "^1.0"
     },
@@ -99,7 +98,8 @@
             "ergebnis/composer-normalize": true,
             "php-http/discovery": true,
             "phpstan/extension-installer": true,
-            "tbachert/spi": true
+            "tbachert/spi": true,
+            "symfony/runtime": true
         },
         "sort-packages": true
     },
