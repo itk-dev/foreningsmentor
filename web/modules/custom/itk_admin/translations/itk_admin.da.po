@@ -28,7 +28,6 @@ msgstr "Indstillinger"
 msgid "Site specific settings"
 msgstr "Site specifikke indstillinger"
 
-#, fuzzy
 msgid "Sitespecific settings"
 msgstr "Site-specifikke indstillinger"
 
