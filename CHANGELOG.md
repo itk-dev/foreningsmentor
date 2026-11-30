@@ -11,6 +11,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 * [PR-59](https://github.com/itk-dev/foreningsmentor/pull/58)
   * Quaterly maintanence
+  * Update drupal core major version 10 -> 11
 
 ## [1.8.8] 2026-11-18
 
