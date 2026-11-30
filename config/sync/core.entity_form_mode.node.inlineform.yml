@@ -6,6 +6,6 @@ dependencies:
     - node
 id: node.inlineform
 label: InlineForm
-description: ''
+description: null
 targetEntityType: node
 cache: true

@@ -5,9 +5,23 @@ dependencies:
   config:
     - core.entity_view_mode.node.teaser
     - field.field.node.course.body
+    - field.field.node.course.field_activities
+    - field.field.node.course.field_activity_type
+    - field.field.node.course.field_anonymized
+    - field.field.node.course.field_child
+    - field.field.node.course.field_coordinators_end_status
+    - field.field.node.course.field_course_type_text
+    - field.field.node.course.field_date_end
+    - field.field.node.course.field_date_start
+    - field.field.node.course.field_diary
+    - field.field.node.course.field_field_coor_end_status_text
+    - field.field.node.course.field_finished
+    - field.field.node.course.field_mentor
+    - field.field.node.course.field_mentors_end_status
+    - field.field.node.course.field_mentors_end_status_text
     - node.type.course
   module:
-    - text
+    - text_with_summary
     - user
 id: node.course.teaser
 targetEntityType: node

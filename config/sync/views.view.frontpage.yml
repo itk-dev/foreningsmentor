@@ -8,6 +8,7 @@ dependencies:
   module:
     - node
     - user
+    - views_string_aggregation
 _core:
   default_config_hash: ezK5Dw8P_4bqJdDQIiecSAJak9p1Wf1yDwHzTutGFuQ
 id: frontpage

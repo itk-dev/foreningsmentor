@@ -1,0 +1,22 @@
+uuid: af0219b5-8e25-4f61-83ae-70594d7b621e
+langcode: da
+status: true
+dependencies:
+  config:
+    - node.type.child
+id: node.child.promote
+field_name: promote
+entity_type: node
+bundle: child
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Tilsluttet
+  off_label: Afbrudt
+field_type: boolean

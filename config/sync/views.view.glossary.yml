@@ -7,6 +7,7 @@ dependencies:
   module:
     - node
     - user
+    - views_string_aggregation
 _core:
   default_config_hash: _12Vkw1VGBz_s0_W_LLVCrBPpioNSnB6zcd1lUAQubM
 id: glossary
@@ -333,6 +334,7 @@ display:
           summary: ''
           order: asc
           empty_table: false
+          class: ''
       row:
         type: fields
         options:

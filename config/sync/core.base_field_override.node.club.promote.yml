@@ -1,0 +1,22 @@
+uuid: 27f5ea5f-ca99-41b3-a91f-4ec3cc598b1a
+langcode: da
+status: true
+dependencies:
+  config:
+    - node.type.club
+id: node.club.promote
+field_name: promote
+entity_type: node
+bundle: club
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Tilsluttet
+  off_label: Afbrudt
+field_type: boolean

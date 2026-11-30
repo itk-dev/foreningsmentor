@@ -6,6 +6,6 @@ dependencies:
     - node
 id: node.journal
 label: Dagbog
-description: ''
+description: null
 targetEntityType: node
 cache: true

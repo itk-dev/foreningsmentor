@@ -1,0 +1,22 @@
+uuid: 0eb0e6b2-2806-4a0a-b611-722e13918619
+langcode: da
+status: true
+dependencies:
+  config:
+    - node.type.bricky
+id: node.bricky.promote
+field_name: promote
+entity_type: node
+bundle: bricky
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Tilsluttet
+  off_label: Afbrudt
+field_type: boolean
