@@ -606,10 +606,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              pm: '0'
-              coordinator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -649,9 +645,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -700,12 +693,11 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: true
           group_info:
             label: Forløb
@@ -819,6 +811,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
       query:
@@ -1422,10 +1415,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              pm: '0'
-              coordinator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -1465,9 +1454,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -1516,12 +1502,11 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: true
           group_info:
             label: Forløb
@@ -1580,6 +1565,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -1624,6 +1611,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -2315,10 +2304,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              pm: '0'
-              coordinator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -2358,9 +2343,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             reduce: false
           is_grouped: false
           group_info:
@@ -2409,12 +2391,11 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: true
           group_info:
             label: Forløb
@@ -2473,6 +2454,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''
@@ -2517,6 +2500,8 @@ display:
             min_placeholder: ''
             max_placeholder: ''
             placeholder: ''
+            min_label: Min
+            max_label: Max
           is_grouped: false
           group_info:
             label: ''

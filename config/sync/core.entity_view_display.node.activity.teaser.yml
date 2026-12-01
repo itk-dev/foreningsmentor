@@ -4,6 +4,14 @@ status: true
 dependencies:
   config:
     - core.entity_view_mode.node.teaser
+    - field.field.node.activity.field_activity
+    - field.field.node.activity.field_club
+    - field.field.node.activity.field_club_contact_person
+    - field.field.node.activity.field_club_contact_person_email
+    - field.field.node.activity.field_club_contact_person_phone
+    - field.field.node.activity.field_course
+    - field.field.node.activity.field_date_end
+    - field.field.node.activity.field_date_start
     - node.type.activity
   module:
     - user

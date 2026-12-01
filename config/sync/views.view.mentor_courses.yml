@@ -15,6 +15,7 @@ dependencies:
     - datetime
     - node
     - user
+    - views_string_aggregation
 id: mentor_courses
 label: Mentorforløb
 module: views
@@ -714,9 +715,6 @@ display:
             multiple: false
             remember_roles:
               authenticated: authenticated
-              anonymous: '0'
-              mentor: '0'
-              coordinator: '0'
             placeholder: ''
           is_grouped: false
           group_info:
@@ -821,6 +819,7 @@ display:
           empty_table: false
           caption: ''
           description: ''
+          class: ''
       row:
         type: fields
       query:

@@ -132,4 +132,5 @@ content:
     weight: 10
     region: content
 hidden:
+  created: true
   langcode: true

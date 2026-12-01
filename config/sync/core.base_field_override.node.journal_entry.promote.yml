@@ -1,0 +1,22 @@
+uuid: 06a06ad5-007e-4a96-9ff1-88ab87db66d9
+langcode: da
+status: true
+dependencies:
+  config:
+    - node.type.journal_entry
+id: node.journal_entry.promote
+field_name: promote
+entity_type: node
+bundle: journal_entry
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Tilsluttet
+  off_label: Afbrudt
+field_type: boolean

@@ -215,7 +215,11 @@ function foreningsmentor_form_alter(&$form, &$form_state, $form_id): void {
         if (isset($form['list'])) {
           if ($form_state->getStorage()['views_bulk_operations']['view_id'] == 'volunteers') {
             foreach ($form['list']['#items'] as $username) {
-              $user = user_load_by_name($username);
+              $users = \Drupal::entityTypeManager()->getStorage('user')->loadByProperties(['name' => $username]);
+              $user = reset($users);
+              if (!$user) {
+                continue;
+              }
               $name = $user->get('field_name')->value ?: $user->getEmail();
 
               $newList[$user->getEmail()] = $name;
@@ -224,12 +228,11 @@ function foreningsmentor_form_alter(&$form, &$form_state, $form_id): void {
           else {
             if ($form_state->getStorage()['views_bulk_operations']['view_id'] == 'children_view_page') {
               foreach ($form['list']['#items'] as $child_name) {
-                $query = \Drupal::entityQuery('node');
-                $query->accessCheck();
-                $query->condition('type', 'child');
-                $query->condition('title', $child_name);
-
-                $p = $query->execute();
+                $p = \Drupal::entityQuery('node')
+                  ->accessCheck(TRUE)
+                  ->condition('type', 'child')
+                  ->condition('title', $child_name)
+                  ->execute();
 
                 $nodes = Node::loadMultiple($p);
 

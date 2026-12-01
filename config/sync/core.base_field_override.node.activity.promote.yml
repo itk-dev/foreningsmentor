@@ -1,0 +1,22 @@
+uuid: 8e2e810c-e506-40f1-8a9f-7e4595fbe7bc
+langcode: da
+status: true
+dependencies:
+  config:
+    - node.type.activity
+id: node.activity.promote
+field_name: promote
+entity_type: node
+bundle: activity
+label: Promoted
+description: ''
+required: false
+translatable: true
+default_value:
+  -
+    value: 1
+default_value_callback: ''
+settings:
+  on_label: Tilsluttet
+  off_label: Afbrudt
+field_type: boolean

@@ -1,6 +1,6 @@
-version: "3"
+version: '3'
 
-dotenv: [".env.task", ".env"]
+dotenv: ['.env.task', '.env']
 
 includes:
   translation:
@@ -28,7 +28,7 @@ tasks:
   compose:
     desc: Run docker compose or itkdev-docker-compose if TASK_DOCKER_COMPOSE is set in .task.env
     cmds:
-      - "{{ .DOCKER_COMPOSE }} {{ .CLI_ARGS }}"
+      - '{{ .DOCKER_COMPOSE }} {{ .CLI_ARGS }}'
     silent: true
 
   composer:

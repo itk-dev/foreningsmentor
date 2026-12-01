@@ -67,9 +67,11 @@ function foreningsmentor_access_control_node_grants(
   AccountInterface $account,
   $op,
 ) {
-  $grants = &drupal_static(__FUNCTION__);
-  if (!is_null($grants)) {
-    return $grants;
+  // Grants depend on the account, so cache per user for the request.
+  $cache = \Drupal::cache('memory');
+  $cid = __FUNCTION__ . ':' . $account->id();
+  if ($cached = $cache->get($cid)) {
+    return $cached->data;
   }
 
   $grants = [];
@@ -133,6 +135,8 @@ function foreningsmentor_access_control_node_grants(
     // Assign NID's as grant ID's.
     $grants['foreningsmentor_access_control'] = array_merge($child_ids, $journal_entry_ids, $course_ids, $activity_ids);
   }
+
+  $cache->set($cid, $grants);
 
   return $grants;
 }
