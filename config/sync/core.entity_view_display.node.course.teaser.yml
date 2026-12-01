@@ -21,7 +21,7 @@ dependencies:
     - field.field.node.course.field_mentors_end_status_text
     - node.type.course
   module:
-    - text_with_summary
+    - text
     - user
 id: node.course.teaser
 targetEntityType: node
