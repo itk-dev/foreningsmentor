@@ -46,7 +46,7 @@
         "drupal/views_data_export": "^1.0",
         "drupal/views_string_aggregation": "^1.0",
         "drush/drush": "^13.8",
-        "furf/jquery-ui-touch-punch": "1.0.0",
+        "furf/jquery-ui-touch-punch": "^1.0",
         "itk-dev/itk_siteimprove": "^1.4",
         "itk-dev/web_accessibility_statement": "^1.0",
         "vincentlanglet/twig-cs-fixer": "^3.0",
